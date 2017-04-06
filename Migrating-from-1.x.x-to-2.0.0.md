@@ -15,7 +15,7 @@ The method `countryIsoToValue` was deprecated, you should use `getCountry` inste
 countryIsoToValue('US'); // 'United States'
 ```
 
-#### With version 2.x.x
+#### With version 2.0.0
 ```js
 getCountry('US'); // {name: "United States", iso2: "US", iso3: "USA", isoNumeric: "840"}
 getCountry('US').name; // 'United States'
